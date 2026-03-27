@@ -1,0 +1,21 @@
+{\rtf1\fbidis\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Segoe UI;}}
+{\colortbl ;\red0\green0\blue0;}
+{\*\generator Riched20 10.0.26100}\viewkind4\uc1 
+\pard\tx720\cf1\f0\fs38 -- Create patients table\par
+CREATE TABLE patients (\par
+    patient_id INT PRIMARY KEY,\par
+    name VARCHAR(50),\par
+    age INT,\par
+    gender VARCHAR(10),\par
+    department VARCHAR(50),\par
+    doctor_id INT,\par
+    visit_date DATE\par
+);\par
+\par
+-- Create doctors table\par
+CREATE TABLE doctors (\par
+    doctor_id INT PRIMARY KEY,\par
+    doctor_name VARCHAR(50),\par
+    department VARCHAR(50)\par
+);\par
+}
